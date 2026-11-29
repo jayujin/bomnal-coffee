@@ -50,13 +50,8 @@
   .btn-main{background:var(--bean);color:var(--paper)}
   .btn-main:hover{background:#5d4334}
   .btn-sub{border:1.5px solid var(--bean);color:var(--bean)}
-  .hero-art{justify-self:center;width:100%;max-width:380px}
-  .petal{position:absolute;width:14px;height:14px;background:var(--blossom);border-radius:80% 0 80% 0;opacity:.7;animation:fall linear infinite}
-  @keyframes fall{
-    from{transform:translateY(-40px) rotate(0)}
-    to{transform:translateY(720px) rotate(360deg)}
-  }
-  @media (prefers-reduced-motion: reduce){.petal{animation:none;display:none}}
+  .hero-art{justify-self:center;width:100%;max-width:420px;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:#E8D3C4;box-shadow:0 20px 50px rgba(74,52,40,.18)}
+  .hero-art video{width:100%;height:100%;object-fit:cover;display:block}
 
   /* 섹션 공통 */
   section{padding:88px 0}
@@ -111,7 +106,7 @@
     .hero .wrap{grid-template-columns:1fr;text-align:center}
     .hero p{margin-left:auto;margin-right:auto}
     .btns{justify-content:center}
-    .hero-art{max-width:260px;order:-1}
+    .hero-art{max-width:320px;order:-1}
     .about-grid,.menu-grid,.visit-grid{grid-template-columns:1fr}
     .nav ul{gap:16px}
     section{padding:64px 0}
@@ -145,16 +140,10 @@
 <main id="top">
   <!-- 히어로 -->
   <section class="hero" aria-label="소개">
-    <span class="petal" style="left:8%;animation-duration:11s;animation-delay:-2s"></span>
-    <span class="petal" style="left:28%;animation-duration:14s;animation-delay:-7s"></span>
-    <span class="petal" style="left:52%;animation-duration:12s;animation-delay:-4s"></span>
-    <span class="petal" style="left:74%;animation-duration:15s;animation-delay:-9s"></span>
-    <span class="petal" style="left:90%;animation-duration:13s;animation-delay:-1s"></span>
-
     <div class="wrap">
       <div>
         <span class="eyebrow">SINCE 2019 · 동네 골목 카페</span>
-        <h1>오늘도 당신의<br><em>봄날</em> 한 잔</h1>
+        <h1>오늘 하루의<br><em>쉼표</em> 한 잔</h1>
         <p>매일 아침 조금씩 볶은 원두로 천천히 내린 커피,<br>직접 구운 구움과자가 있는 골목 안 작은 카페입니다.</p>
         <div class="btns">
           <a href="#menu" class="btn btn-main">메뉴 보기</a>
@@ -162,23 +151,9 @@
         </div>
       </div>
 
-      <svg class="hero-art" viewBox="0 0 320 320" role="img" aria-label="벚꽃 가지 아래 놓인 커피잔 그림">
-        <circle cx="160" cy="170" r="140" fill="#F7E3DC"/>
-        <path d="M40 70 Q120 40 210 80 T300 60" stroke="#7A5A48" stroke-width="5" fill="none" stroke-linecap="round"/>
-        <path d="M150 62 Q170 90 160 110" stroke="#7A5A48" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-        <g fill="#F2C6C2">
-          <circle cx="78" cy="62" r="13"/><circle cx="118" cy="52" r="11"/><circle cx="196" cy="74" r="14"/>
-          <circle cx="248" cy="70" r="11"/><circle cx="160" cy="112" r="10"/><circle cx="282" cy="58" r="9"/>
-        </g>
-        <g fill="#C9706A"><circle cx="78" cy="62" r="3.5"/><circle cx="196" cy="74" r="4"/><circle cx="248" cy="70" r="3"/></g>
-        <ellipse cx="160" cy="262" rx="96" ry="14" fill="#E8D3C4"/>
-        <path d="M92 168h136v38a58 58 0 0 1-58 58h-20a58 58 0 0 1-58-58z" fill="#FFFDF9" stroke="#4A3428" stroke-width="4"/>
-        <path d="M228 182h14a22 22 0 0 1 0 44h-18" fill="none" stroke="#4A3428" stroke-width="4"/>
-        <ellipse cx="160" cy="168" rx="68" ry="12" fill="#6B4A38" stroke="#4A3428" stroke-width="4"/>
-        <path d="M146 162q14-10 28 0q-14 8-28 0" fill="#D9B79E"/>
-        <path d="M138 146c-8-12 8-18 0-32M162 140c-8-12 8-18 0-32M186 146c-8-12 8-18 0-32" stroke="#B8A091" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
-        <path d="M122 218q38 18 76 0" stroke="#F2C6C2" stroke-width="5" fill="none" stroke-linecap="round"/>
-      </svg>
+      <div class="hero-art">
+        <video src="cafe.mp4" autoplay muted loop playsinline preload="auto" aria-label="카페 분위기 영상"></video>
+      </div>
     </div>
   </section>
 
@@ -221,13 +196,13 @@
           <h3>커피</h3>
           <div class="item"><span class="name">아메리카노<small>오늘의 블렌드 · 산미 적고 고소하게</small></span><span class="dots"></span><span class="price">4,000</span></div>
           <div class="item"><span class="name">카페라떼</span><span class="dots"></span><span class="price">4,800</span></div>
-          <div class="item"><span class="name">봄날 라떼<span class="badge">대표</span><small>벚꽃 시럽과 우유 거품</small></span><span class="dots"></span><span class="price">5,800</span></div>
+          <div class="item"><span class="name">봄날 라떼<span class="badge">대표</span><small>꿀 시럽과 부드러운 우유 거품</small></span><span class="dots"></span><span class="price">5,800</span></div>
           <div class="item"><span class="name">핸드드립<small>싱글 오리진 2종 중 선택</small></span><span class="dots"></span><span class="price">6,000</span></div>
           <div class="item"><span class="name">아인슈페너</span><span class="dots"></span><span class="price">5,500</span></div>
         </div>
         <div class="menu-col">
           <h3>음료 · 디저트</h3>
-          <div class="item"><span class="name">딸기 우유<span class="badge">시즌</span><small>생딸기를 직접 갈아 넣어요</small></span><span class="dots"></span><span class="price">6,000</span></div>
+          <div class="item"><span class="name">밀크티<span class="badge">인기</span><small>홍차를 우유에 직접 우려내요</small></span><span class="dots"></span><span class="price">6,000</span></div>
           <div class="item"><span class="name">유자 캐모마일 티</span><span class="dots"></span><span class="price">5,000</span></div>
           <div class="item"><span class="name">플레인 스콘<small>클로티드 크림 · 딸기잼 포함</small></span><span class="dots"></span><span class="price">3,800</span></div>
           <div class="item"><span class="name">휘낭시에 (2개)</span><span class="dots"></span><span class="price">4,200</span></div>
